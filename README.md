@@ -24,8 +24,10 @@ mean and variance of the computed function values.
  Verify the generated results
 # CALCULATION 
 
+<img width="422" height="495" alt="image" src="https://github.com/user-attachments/assets/4059b87e-52dc-4e2d-aece-f86fe60af61e" />
 
-# TABULATION 
+
 
 
 # RESULT 
+thus the Simulation of Mean and Variance using SCILAB: This experiment involves generating a set of random data samples using SCILAB and calculating their mean and variance. It helps analyse the average value, data distribution, and deviation of samples from the mean. is calculated
